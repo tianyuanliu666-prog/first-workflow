@@ -3,8 +3,6 @@ on:
 jobs:
   first-workflow:
     runs-on: ubuntu-latest
-    env:
-      IMAGE_NAME: Dockerfile
     steps:
     - name: Checkout
       uses: actions/checkout@v4
